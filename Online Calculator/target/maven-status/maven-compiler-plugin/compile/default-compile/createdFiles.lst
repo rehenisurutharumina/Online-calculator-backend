@@ -1,0 +1,12 @@
+org\example\onlinecalculator\config\WebConfig.class
+org\example\onlinecalculator\dto\CalculationResponse.class
+org\example\onlinecalculator\service\CalculatorService.class
+org\example\onlinecalculator\exception\GlobalExceptionHandler.class
+org\example\onlinecalculator\controller\CalculatorController.class
+org\example\onlinecalculator\dto\CalculationRequest.class
+org\example\onlinecalculator\exception\ErrorResponse.class
+org\example\onlinecalculator\config\WebConfig$1.class
+org\example\onlinecalculator\repository\CalculationHistoryRepository.class
+org\example\onlinecalculator\OnlineCalculatorApplication.class
+org\example\onlinecalculator\exception\CalculatorException.class
+org\example\onlinecalculator\entity\CalculationHistory.class
